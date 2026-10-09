@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TravelGo - MakeMyTrip Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <h2>TravelGo</h2>
+        <a href="#home">Home</a>
+        <a href="#booking">Flights</a>
+        <a href="#destinations">Destinations</a>
+    </div>
+
+    <!-- Main Banner -->
+    <div class="banner" id="home">
+        <h1>Explore The World</h1>
+        <p>Book flights and plan your next trip</p>
+    </div>
+
+    <!-- Booking Form -->
+    <div class="booking" id="booking">
+        <h2>Book Your Flight</h2>
+
+        <label>From:</label>
+        <input type="text" id="from" placeholder="Enter city">
+
+        <label>To:</label>
+        <input type="text" id="to" placeholder="Enter destination">
+
+        <label>Travel Date:</label>
+        <input type="date" id="date">
+
+        <button onclick="searchFlight()">Search Flights</button>
+
+        <p id="result"></p>
+    </div>
+
+    <!-- Destinations -->
+    <div class="destinations" id="destinations">
+        <h2>Popular Destinations</h2>
+
+        <div class="places">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=600&q=80" alt="Goa beach">
+                <h3>Goa</h3>
+                <p>Enjoy beautiful beaches.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80" alt="Mountain view">
+                <h3>Manali</h3>
+                <p>Explore mountains and nature.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=600&q=80" alt="Jaipur city">
+                <h3>Jaipur</h3>
+                <p>Discover India's royal heritage.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>TravelGo | Your Journey, Your Memories</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
